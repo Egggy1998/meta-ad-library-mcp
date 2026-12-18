@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adradar": {
+      "type": "streamable-http",
+      "url": "https://adradarmcp.cloud/mcp"
+    }
+  }
+}
