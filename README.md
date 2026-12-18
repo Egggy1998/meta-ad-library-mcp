@@ -53,7 +53,7 @@ One row from a UK scan for "solar panels" on December 17, 2026:
   "days_running": 141,
   "hook_type": "audience_callout",
   "primary_angle": "speed_convenience",
-  "winning_score": 80
+  "winning_score": 65
 }
 ```
 
