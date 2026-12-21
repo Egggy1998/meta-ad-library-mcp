@@ -1,4 +1,4 @@
-# Meta Ad Library MCP server (AdRadar)
+# Meta Ad Library MCP server (AdRadar, Meta Ads Radar MCP)
 
 Search the public Meta Ad Library (Facebook and Instagram ads) from Claude, ChatGPT, Cursor, Codex or any MCP client. Ask for a keyword and a country and get back the active ads, how many days each one has been running, the hook and angle it uses, and a Winning Score from 0 to 100. No Meta access token, no ad account and no Meta developer app needed.
 
@@ -64,6 +64,38 @@ Winning Score: 45% longevity (days running on a log scale that tops out at 180 d
 - "Find the longest-running sauna blanket ads in the US and group them by angle."
 - "Which hooks do UK solar panel installers keep running on Facebook?"
 - "Score this ad copy and tell me what to fix before I launch it."
+
+## Guides
+
+Connect and set up:
+
+- [Meta Ad Library MCP server: what it does and how to connect](https://adradarmcp.cloud/en/answers/meta-ad-library-mcp-server)
+- [Search the Facebook Ad Library from ChatGPT](https://adradarmcp.cloud/en/answers/chatgpt-facebook-ad-library)
+- [Meta Ads AI connectors compared with a read-only Ad Library MCP](https://adradarmcp.cloud/en/answers/meta-ads-ai-connectors)
+- [AdRadar in Gemini, Antigravity and Gemini CLI](https://adradarmcp.cloud/en/setup/gemini)
+- [Live demo: competitor ads that have run for months](https://adradarmcp.cloud/en/demo/)
+
+Using the Meta Ad Library:
+
+- [Meta Ad Library filters explained](https://adradarmcp.cloud/en/answers/meta-ad-library-filters)
+- [Meta Ad Library EU data explained](https://adradarmcp.cloud/en/answers/meta-ad-library-eu-data)
+- [See all ads a Facebook Page runs](https://adradarmcp.cloud/en/answers/facebook-page-ads)
+- [Download Meta Ad Library ads](https://adradarmcp.cloud/en/answers/download-meta-ad-library-ads)
+- [Facebook Ad Library not working? Fixes](https://adradarmcp.cloud/en/answers/facebook-ad-library-not-working)
+
+Choosing a tool:
+
+- [Best Facebook ad spy tools in 2026: subscription or per scan](https://adradarmcp.cloud/en/answers/best-facebook-ad-spy-tools)
+- [AdRadar vs BigSpy](https://adradarmcp.cloud/en/answers/ad-radar-vs-bigspy), [vs Foreplay](https://adradarmcp.cloud/en/answers/ad-radar-vs-foreplay), [vs Apify](https://adradarmcp.cloud/en/answers/ad-radar-vs-apify), [vs Dropispy](https://adradarmcp.cloud/en/answers/ad-radar-vs-dropispy)
+- [Which Ad Radar? AdRadar MCP and other products with the same name](https://adradarmcp.cloud/en/answers/which-ad-radar)
+- [Competitor ad research per client for agencies](https://adradarmcp.cloud/en/answers/ad-radar-for-agencies)
+- [Niche ad research from supplements to fitness](https://adradarmcp.cloud/en/answers/ad-radar-niche-ads)
+
+Sample reports built from real scans:
+
+- [Longest-running berberine Facebook ads](https://adradarmcp.cloud/en/reports/berberine)
+- [Longest-running lash growth serum Facebook ads](https://adradarmcp.cloud/en/reports/lash-growth-serum)
+- [Longest-running LED face mask Facebook ads](https://adradarmcp.cloud/en/reports/led-face-mask)
 
 ## Pricing
 
