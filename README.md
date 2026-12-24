@@ -11,6 +11,20 @@ AdRadar is not affiliated with Meta Platforms, Inc.
 
 > This repository only holds the setup guide and client configs. AdRadar is a hosted service; the server code is not open source.
 
+## Use it in ChatGPT
+
+Ask ChatGPT for competitor ads and get the active ones from the public Meta Ad Library, with days running, hook and angle.
+
+1. Turn on Developer mode, then create a custom connector with the URL `https://adradarmcp.cloud/mcp` and OAuth. Availability depends on your ChatGPT plan and workspace settings.
+2. Sign in with Google (3 free scans).
+3. Ask: "Use AdRadar to find the longest-running active protein powder ads in the US. Show advertiser, days running, hook and angle."
+
+## Meta's own ads connector or AdRadar?
+
+Meta's ads MCP server is built around your ad account and now includes an Ad Library search. AdRadar needs no ad account: it ranks competitor ads by run time and creative reuse, and you pay per scan.
+
+Guide: https://adradarmcp.cloud/en/setup/chatgpt?utm_source=github&utm_medium=repo&utm_campaign=meta_ad_library_mcp
+
 ## Connect it
 
 **Claude (claude.ai or desktop) and ChatGPT:** add a custom connector with the URL `https://adradarmcp.cloud/mcp` and sign in with Google when asked.
@@ -99,7 +113,7 @@ Sample reports built from real scans:
 
 ## Pricing
 
-3 free scans after Google sign-in. Packs from $3 for 60 scans; VietQR packs from 75,000 VND. Credits never expire. Current prices: https://adradarmcp.cloud/en/pay?utm_source=github&utm_medium=repo&utm_campaign=meta_ad_library_mcp
+3 free scans after Google sign-in. Packs from $3 for 60 scans. Credits never expire. Current prices: https://adradarmcp.cloud/en/pay?utm_source=github&utm_medium=repo&utm_campaign=meta_ad_library_mcp
 
 Agents with a USDC wallet can also pay $0.01 per call over x402 with no account: spec at https://adradarmcp.cloud/openapi.json
 
